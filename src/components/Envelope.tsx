@@ -226,7 +226,7 @@ export default function Envelope({ onOpen, onReveal, onDone }: { onOpen: () => v
                 <br />
                 <span className="font-serif italic text-sage" style={{ fontSize: '4.4cqw' }}>&amp;</span>
                 <br />
-                Aashna Zahir
+                Aashana
               </p>
               <p className="mt-[2.5cqw] font-serif tracking-[0.2em] text-forest/75" style={{ fontSize: '3.4cqw' }}>
                 17 · 01 · 2027
@@ -258,7 +258,7 @@ export default function Envelope({ onOpen, onReveal, onDone }: { onOpen: () => v
                   <p className="text-center font-names font-medium leading-[1.02] text-forest [text-shadow:0_1px_0_rgba(255,255,255,0.6)]" style={{ fontSize: '8cqw' }}>
                     <span className="block">Taki Raza</span>
                     <span className="block" style={{ fontSize: '5.6cqw' }}>&amp;</span>
-                    <span className="block">Aashna Zahir</span>
+                    <span className="block">Aashana</span>
                   </p>
                   <LeafPearlDivider className="mt-[1.8cqw] scale-[.8]" />
                   <p className="mt-[1.2cqw] font-serif font-medium tracking-[0.16em] text-forest/85" style={{ fontSize: '4.2cqw' }}>

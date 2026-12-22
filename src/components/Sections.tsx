@@ -11,9 +11,9 @@ const WEDDING_TIME = '8:00 PM'
 const TARGET = Date.parse('2027-01-17T20:00:00+05:30')
 const MAP_URL = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${VENUE_NAME}, ${VENUE_ADDRESS}`)}`
 const EVENT = {
-  title: 'Nikah Ceremony — Taki Raza & Aashna Zahir',
+  title: 'Nikah Ceremony — Taki Raza & Aashana',
   location: `${VENUE_NAME}, ${VENUE_ADDRESS}`,
-  details: 'Join Taki Raza and Aashna Zahir for their Nikah at 8:00 PM.',
+  details: 'Join Taki Raza and Aashana for their Nikah at 8:00 PM.',
   start: new Date(TARGET).toISOString().replace(/[-:]/g, '').replace('.000', ''),
 }
 
@@ -100,7 +100,7 @@ export function Hero() {
           </span>
           <span className="my-1 block font-serif text-[1.8rem] italic text-sage">&amp;</span>
           <span className="block">
-            Aashna Zahir
+            Aashana
           </span>
         </h1>
         <LeafPearlDivider className="mt-6" />
@@ -186,7 +186,7 @@ function downloadIcs() {
     'CALSCALE:GREGORIAN',
     'METHOD:PUBLISH',
     'BEGIN:VEVENT',
-    'UID:nikah-takiraza-aashnazahir-20270117@wishnote.co.in',
+    'UID:nikah-takiraza-aashana-20270117@wishnote.co.in',
     `DTSTAMP:${stamp}`,
     `DTSTART:${EVENT.start}`,
     `SUMMARY:${esc(EVENT.title)}`,
@@ -196,7 +196,7 @@ function downloadIcs() {
     'BEGIN:VALARM',
     'TRIGGER:-P1D',
     'ACTION:DISPLAY',
-    'DESCRIPTION:Nikah of Taki Raza & Aashna Zahir tomorrow',
+    'DESCRIPTION:Nikah of Taki Raza & Aashana tomorrow',
     'END:VALARM',
     'END:VEVENT',
     'END:VCALENDAR',
@@ -204,7 +204,7 @@ function downloadIcs() {
   const url = URL.createObjectURL(new Blob([ics], { type: 'text/calendar;charset=utf-8' }))
   const a = document.createElement('a')
   a.href = url
-  a.download = 'Nikah-TakiRaza-AashnaZahir.ics'
+  a.download = 'Nikah-TakiRaza-Aashana.ics'
   document.body.appendChild(a)
   a.click()
   a.remove()

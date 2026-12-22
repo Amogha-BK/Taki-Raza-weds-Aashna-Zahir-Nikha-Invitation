@@ -11,7 +11,7 @@ export default function App() {
   const music = useMusic()
 
   useEffect(() => {
-    document.title = 'Taki Raza & Aashna Zahir · 17.01.2027'
+    document.title = 'Taki Raza & Aashana · 17.01.2027'
     document.body.style.overflow = overlay ? 'hidden' : ''
   }, [overlay])
 
