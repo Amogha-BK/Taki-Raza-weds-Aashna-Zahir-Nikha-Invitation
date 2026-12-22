@@ -11,7 +11,7 @@ export default function App() {
   const music = useMusic()
 
   useEffect(() => {
-    document.title = 'Mohammed Hadi & Anam Fatema · 28.01.2027'
+    document.title = 'Taki Raza & Aashna Zahir · 17.01.2027'
     document.body.style.overflow = overlay ? 'hidden' : ''
   }, [overlay])
 
@@ -44,7 +44,7 @@ export default function App() {
         <Hero />
         <Parents />
         <SectionBreak />
-          <SaveTheDate />
+        <SaveTheDate />
         <SectionBreak />
         <Timeline />
         <Venue />

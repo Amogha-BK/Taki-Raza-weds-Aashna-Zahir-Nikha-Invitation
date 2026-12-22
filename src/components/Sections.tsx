@@ -4,15 +4,17 @@ import ScratchCard from './ScratchCard'
 import RevealConfetti from './RevealConfetti'
 import { BotanicalDivider, BowDivider, DiamondDivider, EmbossBranch, Floral, Icon, LeafPearlDivider, Pearl, Petals, Reveal } from './ornaments'
 
-const MAP_URL = 'https://www.google.com/maps?daddr=WGW3%2BP6G,+Vanzar,+Gujarat+382210'
-const VENUE_ADDRESS = 'Vanzar, near Sarkhej, Ahmedabad'
-const TARGET = Date.UTC(2027, 0, 28, 14, 30) // 28 Jan 2027, 8:00 PM IST
+const VENUE_NAME = 'Gandhi Hall'
+const VENUE_ADDRESS = 'Sarkhej'
+const WEDDING_DATE = '17 January 2027'
+const WEDDING_TIME = '8:00 PM'
+const TARGET = Date.parse('2027-01-17T20:00:00+05:30')
+const MAP_URL = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${VENUE_NAME}, ${VENUE_ADDRESS}`)}`
 const EVENT = {
-  title: 'Nikah Ceremony & Dinner — Mohammed Hadi & Anam Fatema',
-  location: `Super Farm, ${VENUE_ADDRESS}`,
-  details: 'With hearts full of love and joy, we invite you to celebrate the wedding of Mohammed Hadi & Anam Fatema. Nikah at 8:00 PM, followed by dinner.',
-  start: '20270128T143000Z',
-  end: '20270128T180000Z',
+  title: 'Nikah Ceremony — Taki Raza & Aashna Zahir',
+  location: `${VENUE_NAME}, ${VENUE_ADDRESS}`,
+  details: 'Join Taki Raza and Aashna Zahir for their Nikah at 8:00 PM.',
+  start: new Date(TARGET).toISOString().replace(/[-:]/g, '').replace('.000', ''),
 }
 
 function Section({ children, className = '', 'aria-label': ariaLabel }: { children: ReactNode; className?: string; 'aria-label'?: string }) {
@@ -84,12 +86,7 @@ export function Hero() {
 
       <Reveal className="mt-12">
         <p className="mx-auto max-w-[20rem] text-[1.15rem] leading-relaxed text-forest/85">
-          In The Name of ALLAH, The Most Beneficent &amp; Merciful With The Blessings of 14 Masoomin (a.s) and his last Hujjat (a.t.f.s) &amp;
-        </p>
-        <p className="mt-5 text-[0.8rem] font-semibold uppercase leading-[1.9] tracking-[0.15em] text-forest">
-          Mrs. Merunben M. Nayani
-          <span className="block text-sage">&amp;</span>
-          Mr. Haji Masumali B. Nayani
+          In The Name of ALLAH, The Most Beneficent &amp; Merciful With The Blessings of 14 Masoomin (a.s) and his last Hujjat (a.t.f.s)
         </p>
         <p className="mx-auto mt-5 max-w-[20rem] text-[1.2rem] leading-[1.65] text-forest/85">
           With hearts full of love and joy, and a prayer for Allah's blessing on the life they begin together, joyfully invite you to celebrate the wedding of
@@ -99,11 +96,11 @@ export function Hero() {
       <Reveal className="mt-8" delay={100}>
         <h1 className="font-names text-[clamp(1.9rem,10.5vw,3.15rem)] font-medium leading-[1.2] text-forest">
           <span className="block">
-            Mohammed Hadi
+            Taki Raza
           </span>
           <span className="my-1 block font-serif text-[1.8rem] italic text-sage">&amp;</span>
           <span className="block">
-            Anam Fatema
+            Aashna Zahir
           </span>
         </h1>
         <LeafPearlDivider className="mt-6" />
@@ -122,16 +119,16 @@ export function Parents() {
           <div>
             <p className="label-track">Son of</p>
             <p className="mt-3 text-[1.08rem] leading-[1.55] text-forest">
-              Mrs. Taslim A. Nayani
-              <br />&amp; Haji Abbasali M. Nayani
+              Mr. Hasan Ali Sopariwala
+              <br />&amp; Mrs. Naznin Ben Sopariwala
             </p>
           </div>
           <span className="h-full min-h-24 w-px bg-gradient-to-b from-transparent via-hairline to-transparent" aria-hidden />
           <div>
             <p className="label-track">Daughter of</p>
             <p className="mt-3 text-[1.08rem] leading-[1.55] text-forest">
-              Mrs. Rozmin M. Jamani
-              <br />&amp; Mr. Murtuza H. Jamani
+              Mr. Zahir Abbas Bhimani
+              <br />&amp; Mrs. Mansura Ben Bhimani
             </p>
           </div>
         </div>
@@ -189,10 +186,9 @@ function downloadIcs() {
     'CALSCALE:GREGORIAN',
     'METHOD:PUBLISH',
     'BEGIN:VEVENT',
-    'UID:nikah-mohammedhadi-anamfatema-20270128@wishnote.co.in',
+    'UID:nikah-takiraza-aashnazahir-20270117@wishnote.co.in',
     `DTSTAMP:${stamp}`,
     `DTSTART:${EVENT.start}`,
-    `DTEND:${EVENT.end}`,
     `SUMMARY:${esc(EVENT.title)}`,
     `LOCATION:${esc(EVENT.location)}`,
     `DESCRIPTION:${esc(EVENT.details)}`,
@@ -200,7 +196,7 @@ function downloadIcs() {
     'BEGIN:VALARM',
     'TRIGGER:-P1D',
     'ACTION:DISPLAY',
-    'DESCRIPTION:Nikah of Mohammed Hadi & Anam Fatema tomorrow',
+    'DESCRIPTION:Nikah of Taki Raza & Aashna Zahir tomorrow',
     'END:VALARM',
     'END:VEVENT',
     'END:VCALENDAR',
@@ -208,7 +204,7 @@ function downloadIcs() {
   const url = URL.createObjectURL(new Blob([ics], { type: 'text/calendar;charset=utf-8' }))
   const a = document.createElement('a')
   a.href = url
-  a.download = 'Nikah-MohammedHadi-AnamFatema.ics'
+  a.download = 'Nikah-TakiRaza-AashnaZahir.ics'
   document.body.appendChild(a)
   a.click()
   a.remove()
@@ -235,8 +231,8 @@ export function SaveTheDate() {
       <Reveal className="mx-auto max-w-[350px]">
         <ScratchCard revealed={dateRevealed} onReveal={() => setDateRevealed(true)}>
           <h2 className="label-track">Save the date</h2>
-          <p className="mt-2 text-[clamp(1.45rem,7vw,1.75rem)] font-medium italic leading-tight text-forest">28 January 2027</p>
-          <p className="mt-2 text-[1.05rem] text-forest">8:00 PM · Super Farm</p>
+          <p className="mt-2 text-[clamp(1.45rem,7vw,1.75rem)] font-medium italic leading-tight text-forest">{WEDDING_DATE}</p>
+          <p className="mt-2 text-[1.05rem] text-forest">{WEDDING_TIME} · {VENUE_NAME}</p>
         </ScratchCard>
       </Reveal>
       {dateRevealed && <RevealConfetti />}
@@ -321,7 +317,7 @@ function Milestone({ time, title, sub, icon, delay }: { time: string; title: str
         <h3 className="text-[1.3rem] font-bold leading-snug text-forest/90" style={anim(0, 'translateX(-22px)')}>
           {title}
         </h3>
-        <p className={`text-[1.3rem] leading-snug text-forest ${time === 'After Nikah Ceremony' ? 'font-bold' : 'font-medium'}`} style={anim(140, 'translateX(-22px)')}>
+        <p className="text-[1.3rem] font-medium leading-snug text-forest" style={anim(140, 'translateX(-22px)')}>
           {time}
         </p>
         <p className="text-[0.92rem] text-sage" style={anim(280, 'translateX(-22px)')}>
@@ -344,8 +340,7 @@ function Milestone({ time, title, sub, icon, delay }: { time: string; title: str
 export function Timeline() {
   const [lineRef, lineIn] = useInView<HTMLDivElement>(0.2)
   const items = [
-    { time: '8:00 PM', title: 'Nikah Ceremony', sub: '28 January 2027 · Super Farm', icon: <Icon.Arch className="draw-icon h-16 w-16" /> },
-    { time: 'After Nikah Ceremony', title: 'Dinner', sub: '28 January 2027 · Super Farm', icon: <Icon.Cloche className="draw-icon h-16 w-16" /> },
+    { time: WEDDING_TIME, title: 'Nikah Ceremony', sub: `${WEDDING_DATE} · ${VENUE_NAME}`, icon: <Icon.Arch className="draw-icon h-16 w-16" /> },
   ]
   return (
     <Section className="pb-32" aria-label="Wedding events">
@@ -383,7 +378,7 @@ export function Venue() {
               className="float-soft mx-auto w-44"
               style={{ WebkitMaskImage: 'radial-gradient(ellipse 50% 50% at 50% 50%, #000 62%, transparent 100%)', maskImage: 'radial-gradient(ellipse 50% 50% at 50% 50%, #000 62%, transparent 100%)' }}
             />
-            <h3 className="mt-3 text-[2.1rem] font-medium leading-tight text-forest">Super Farm</h3>
+            <h3 className="mt-3 text-[2.1rem] font-medium leading-tight text-forest">{VENUE_NAME}</h3>
             <p className="mt-1 text-[1.12rem] tracking-wide text-forest/80">{VENUE_ADDRESS}</p>
             <a
               href={MAP_URL}
@@ -424,10 +419,9 @@ export function SpecialNote() {
             <Icon.HeartFill className="h-3.5 w-3.5" />
           </span>
           <p className="text-[1.45rem] italic leading-snug text-forest">
-            "Please do come to my Chachu's wedding!{' '}
-            <Icon.HeartFill className="inline-block h-[0.9em] w-[0.9em] -translate-y-[1px] text-[#c46b72]" />"
+            “Please do join us for my Chachu’s wedding! ❤️”
           </p>
-          <footer className="mt-3 text-[1.02rem] tracking-wide text-sage">— Kiyanali &amp; Kulsumfatema</footer>
+          <footer className="mt-3 text-[1.02rem] tracking-wide text-sage">— Mohammed Hadi, Ayan Ali &amp; Hasnain</footer>
         </blockquote>
       </Reveal>
 
@@ -444,10 +438,11 @@ export function SpecialNote() {
       <Reveal className="mt-8">
         <p className="label-track">With best compliments from</p>
         <ul className="mt-2 space-y-1 text-[1.3rem] font-medium text-forest">
-          <li>Haji Masumali B. Nayani</li>
-          <li>Haji Haiderali M. Nayani</li>
-          <li>Mr. Mohammad Raza H. Nayani</li>
-          <li>Mr. Ounali A. Nayani</li>
+          <li>Late Mr. Rehmatullah Bhai Sopariwala</li>
+          <li>Mr. Haider Bhai Sopariwala</li>
+          <li>Mr. Shabbir Bhai Sopariwala</li>
+          <li>Mr. Aliabbas Sopariwala</li>
+          <li>Mr. Murtuza Sopariwala</li>
         </ul>
       </Reveal>
     </Section>
@@ -459,24 +454,18 @@ export function RsvpContact() {
     <Section className="py-16">
       <Reveal>
         <p className="label-track">RSVP contact</p>
-        <p className="mt-2 text-[1.35rem] font-medium text-forest">Haji Abbasali M. Nayani</p>
+        <p className="mt-2 text-[1.35rem] font-medium text-forest">Mr. Hasan Ali Sopariwala</p>
         <div className="mt-4 flex flex-wrap justify-center gap-2.5">
-          {[
-            ['+91 94291 66214', 'tel:+919429166214'],
-            ['+91 98248 38714', 'tel:+919824838714'],
-          ].map(([label, href]) => (
-            <a
-              key={href}
-              href={href}
-              className="inline-flex items-center gap-2 rounded-full border border-sage/50 bg-ivory/70 px-4 py-2 text-[1.05rem] font-medium tracking-[0.04em] text-forest [font-variant-numeric:lining-nums_tabular-nums] transition-all duration-300 hover:-translate-y-0.5 hover:border-sage hover:bg-ivory hover:shadow-[0_8px_18px_-10px_rgba(37,66,49,0.45)]"
-            >
-              <Icon.Phone className="h-4 w-4 text-sage" />
-              {label}
-            </a>
-          ))}
+          <a
+            href="tel:+919913347940"
+            className="inline-flex items-center gap-2 rounded-full border border-sage/50 bg-ivory/70 px-4 py-2 text-[1.05rem] font-medium tracking-[0.04em] text-forest [font-variant-numeric:lining-nums_tabular-nums] transition-all duration-300 hover:-translate-y-0.5 hover:border-sage hover:bg-ivory hover:shadow-[0_8px_18px_-10px_rgba(37,66,49,0.45)]"
+          >
+            <Icon.Phone className="h-4 w-4 text-sage" />
+            99133 47940
+          </a>
         </div>
         <address className="mx-auto mt-5 max-w-[20rem] text-[1.05rem] not-italic leading-relaxed text-forest/85">
-          102/B Dar E Salam Residency, beside Zam Zam Apartments, near Fatehwadi, Ghachi Hall Road, Juhapura, Ahmedabad 380055
+          B-405, Al Fatima Residency, near Old Bhatta School, Juhapura, Sarkhej 380055
         </address>
       </Reveal>
     </Section>
