@@ -1,0 +1,11 @@
+{
+  "title": "Mohammed Hadi Weds Anam Fatema",
+  "description": "An elegant interactive wedding invitation for guests to explore event details, count down to the celebration, find the venue, and RSVP with ease.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

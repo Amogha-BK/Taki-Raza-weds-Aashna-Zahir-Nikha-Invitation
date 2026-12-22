@@ -1,0 +1,5 @@
+# AgentPlat packages this default favicon directly from source without LFS hydration.
+favicon.png -filter -diff -merge -text
+
+# Vercel serves this track directly from the Git checkout.
+nikah-share-cover.jpg -filter -diff -merge -text

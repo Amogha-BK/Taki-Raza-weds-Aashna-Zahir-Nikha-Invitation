@@ -1,0 +1,4 @@
+# Vercel builds these invitation images from the Git checkout.
+*.webp -filter -diff -merge -text
+
+saja-hai-bait-e-ali-o-zahra.mp3 -filter -diff -merge -text
