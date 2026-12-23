@@ -2,12 +2,13 @@
 @import 'tailwindcss';
 
 @theme {
-  --color-parchment: #f7f3eb;
-  --color-card: #efe9dd;
-  --color-forest: #254231;
-  --color-sage: #6f8271;
-  --color-hairline: #d8d1c5;
-  --color-ivory: #faf8f4;
+  --color-parchment: #f8f4e9;
+  --color-card: #efe5d1;
+  --color-forest: #172b49;
+  --color-sage: #435674;
+  --color-gold: #ae8748;
+  --color-hairline: #c7ab75;
+  --color-ivory: #fffcf2;
   --font-script: 'Great Vibes', cursive;
   --font-serif: 'Cormorant Garamond', Georgia, serif;
   --font-arabic: 'Amiri', serif;
@@ -57,6 +58,26 @@
     radial-gradient(ellipse at 30% 20%, rgba(255, 255, 255, 0.55), transparent 55%),
     radial-gradient(ellipse at 80% 80%, rgba(225, 214, 194, 0.35), transparent 60%);
 }
+
+.invitation-frame {
+  position: absolute;
+  inset: clamp(10px, 4vw, 20px);
+  border: 1px solid var(--color-gold);
+  box-shadow: 0 0 0 3px var(--color-parchment), 0 0 0 4px var(--color-gold);
+  pointer-events: none;
+}
+
+.invitation-frame::before,
+.invitation-frame::after {
+  content: '';
+  position: absolute;
+  width: 26px;
+  height: 26px;
+  border: 1px solid var(--color-gold);
+}
+
+.invitation-frame::before { top: -5px; right: -5px; }
+.invitation-frame::after { bottom: -5px; left: -5px; }
 
 /* Blind emboss: highlight top-left, shade bottom-right */
 .emboss {

@@ -27,9 +27,9 @@ export default function ScratchCard({ children, revealed, onReveal }: {
       context.setTransform(canvas.width / width, 0, 0, canvas.height / height, 0, 0)
 
       const coating = context.createLinearGradient(0, 0, width, height)
-      coating.addColorStop(0, '#254231')
-      coating.addColorStop(0.55, '#526d58')
-      coating.addColorStop(1, '#365540')
+      coating.addColorStop(0, '#172b49')
+      coating.addColorStop(0.55, '#435674')
+      coating.addColorStop(1, '#243a59')
       context.fillStyle = coating
       context.fillRect(0, 0, width, height)
 
@@ -50,7 +50,7 @@ export default function ScratchCard({ children, revealed, onReveal }: {
       context.font = '600 14px Georgia, serif'
       context.textAlign = 'center'
       context.textBaseline = 'middle'
-      context.fillStyle = '#faf8f4'
+      context.fillStyle = '#fffcf2'
       context.fillText('✧  SCRATCH TO REVEAL  ✧', width / 2, height / 2)
     }
 
@@ -101,7 +101,7 @@ export default function ScratchCard({ children, revealed, onReveal }: {
 
   return (
     <>
-      <div className="relative isolate h-[156px] overflow-hidden rounded-2xl bg-gradient-to-b from-ivory to-card shadow-[0_22px_44px_-18px_rgba(37,66,49,0.45)]">
+      <div className="relative isolate h-[156px] overflow-hidden rounded-2xl bg-gradient-to-b from-ivory to-card shadow-[0_22px_44px_-18px_rgba(23,43,73,0.45)]">
         <div className="absolute inset-[6px] rounded-xl border border-sage/35" aria-hidden />
         <div className={`absolute inset-0 flex flex-col items-center justify-center ${revealed ? 'scratch-date-revealed' : ''}`} aria-hidden={!revealed}>
           {children}

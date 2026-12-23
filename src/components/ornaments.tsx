@@ -1,5 +1,5 @@
 import { useEffect, useRef, type CSSProperties, type ReactNode } from 'react'
-import peony from '../assets/peony.webp'
+import weddingFlorals from '../assets/ivory-rose-corner.webp'
 
 /* ---------- Pearls ---------- */
 export function Pearl({ size = 6, glow = false, className = '' }: { size?: number; glow?: boolean; className?: string }) {
@@ -13,9 +13,9 @@ function SageLeaf({ flip = false }: { flip?: boolean }) {
   return (
     <svg width="22" height="10" viewBox="-1 -6 26 12" aria-hidden style={{ transform: flip ? 'scaleX(-1)' : undefined }}>
       <g transform="translate(24 0) rotate(180)">
-        <path d={LEAF} transform="rotate(-14) scale(.9)" fill="#8fa08f" />
-        <path d={LEAF} transform="translate(6 1) rotate(18) scale(.6)" fill="#6f8271" />
-        <path d="M0 0 L21 0" stroke="#6f8271" strokeWidth=".5" transform="rotate(-14) scale(.9)" opacity=".6" />
+        <path d={LEAF} transform="rotate(-14) scale(.9)" fill="#c8a668" />
+        <path d={LEAF} transform="translate(6 1) rotate(18) scale(.6)" fill="#ae8748" />
+        <path d="M0 0 L21 0" stroke="#ae8748" strokeWidth=".5" transform="rotate(-14) scale(.9)" opacity=".6" />
       </g>
     </svg>
   )
@@ -59,11 +59,11 @@ export function BowDivider({ className = '' }: { className?: string }) {
   return (
     <div className={`flex items-center justify-center gap-2 ${className}`} aria-hidden>
       <Hair w="w-16" />
-      <svg width="30" height="14" viewBox="0 0 30 14" fill="none" stroke="#6f8271" strokeWidth="1" strokeLinecap="round">
-        <path d="M15 7C11 2 5 1 4 4s4 5 11 3" fill="#6f8271" fillOpacity=".18" />
-        <path d="M15 7c4-5 10-6 11-3s-4 5-11 3" fill="#6f8271" fillOpacity=".18" />
+      <svg width="30" height="14" viewBox="0 0 30 14" fill="none" stroke="#ae8748" strokeWidth="1" strokeLinecap="round">
+        <path d="M15 7C11 2 5 1 4 4s4 5 11 3" fill="#ae8748" fillOpacity=".18" />
+        <path d="M15 7c4-5 10-6 11-3s-4 5-11 3" fill="#ae8748" fillOpacity=".18" />
         <path d="M15 7l-5 6M15 7l5 6" />
-        <circle cx="15" cy="7" r="1.6" fill="#6f8271" />
+        <circle cx="15" cy="7" r="1.6" fill="#ae8748" />
       </svg>
       <HairR w="w-16" />
     </div>
@@ -149,7 +149,7 @@ export function EmbossPeonyRelief({ className = '', style }: { className?: strin
 
 /* ---------- Photographic floral corners ---------- */
 type Corner = 'tl' | 'tr' | 'bl' | 'br'
-const FLIP: Record<Corner, string> = { tr: 'scale(1,1)', tl: 'scale(-1,1)', br: 'scale(1,-1)', bl: 'scale(-1,-1)' }
+const FLIP: Record<Corner, string> = { tr: 'scaleX(-1)', tl: 'none', br: 'rotate(180deg)', bl: 'scaleY(-1)' }
 const POS: Record<Corner, string> = { tr: 'top-0 right-0', tl: 'top-0 left-0', br: 'bottom-0 right-0', bl: 'bottom-0 left-0' }
 
 const ORIGIN: Record<Corner, string> = { tr: '100% 0%', tl: '0% 0%', br: '100% 100%', bl: '0% 100%' }
@@ -202,14 +202,10 @@ export function Floral({ corner, size = 220, className = '', depth = 0.06 }: { c
       <div className="floral-bloom h-full w-full">
         <div className="floral-sway h-full w-full">
           <img
-            src={peony}
+            src={weddingFlorals}
             alt=""
             className="h-full w-full object-cover"
-            style={{
-              transform: FLIP[corner],
-              WebkitMaskImage: 'radial-gradient(circle at 100% 0%, #000 34%, transparent 70%)',
-              maskImage: 'radial-gradient(circle at 100% 0%, #000 34%, transparent 70%)',
-            }}
+            style={{ transform: FLIP[corner] }}
           />
         </div>
       </div>
@@ -219,13 +215,13 @@ export function Floral({ corner, size = 220, className = '', depth = 0.06 }: { c
 
 /* ---------- Drifting petals ---------- */
 const PETALS = [
-  { left: 8, dur: 14, delay: 0, size: 14, drift: 40, hue: '#f3d9d6' },
-  { left: 22, dur: 18, delay: 4, size: 10, drift: -30, hue: '#f8ebe6' },
-  { left: 38, dur: 16, delay: 9, size: 12, drift: 35, hue: '#f1d3cf' },
-  { left: 55, dur: 20, delay: 2, size: 9, drift: -45, hue: '#faf1ec' },
-  { left: 70, dur: 15, delay: 7, size: 13, drift: 30, hue: '#f3d9d6' },
-  { left: 84, dur: 19, delay: 12, size: 11, drift: -35, hue: '#f8ebe6' },
-  { left: 46, dur: 22, delay: 15, size: 8, drift: 25, hue: '#efcdc8' },
+  { left: 8, dur: 14, delay: 0, size: 14, drift: 40, hue: '#ead8b3' },
+  { left: 22, dur: 18, delay: 4, size: 10, drift: -30, hue: '#f6ebd3' },
+  { left: 38, dur: 16, delay: 9, size: 12, drift: 35, hue: '#e5cea2' },
+  { left: 55, dur: 20, delay: 2, size: 9, drift: -45, hue: '#fffcf2' },
+  { left: 70, dur: 15, delay: 7, size: 13, drift: 30, hue: '#ead8b3' },
+  { left: 84, dur: 19, delay: 12, size: 11, drift: -35, hue: '#f6ebd3' },
+  { left: 46, dur: 22, delay: 15, size: 8, drift: 25, hue: '#dfc391' },
 ]
 
 export function Petals({ className = '' }: { className?: string }) {
@@ -239,7 +235,7 @@ export function Petals({ className = '' }: { className?: string }) {
         >
           <svg width={p.size} height={p.size * 1.25} viewBox="0 0 20 25" className="petal-spin">
             <path d="M10 0C16 5 20 12 17 19C15 23 12 25 10 25C8 25 5 23 3 19C0 12 4 5 10 0Z" fill={p.hue} />
-            <path d="M10 3C11 10 11 17 10 23" stroke="#e2bdb7" strokeWidth=".6" fill="none" opacity=".6" />
+            <path d="M10 3C11 10 11 17 10 23" stroke="#c5a575" strokeWidth=".6" fill="none" opacity=".6" />
           </svg>
         </span>
       ))}

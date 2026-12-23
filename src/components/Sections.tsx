@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
-import pin from '../assets/pin.webp'
+import pin from '../assets/navy-map-pin.webp'
 import ScratchCard from './ScratchCard'
 import RevealConfetti from './RevealConfetti'
 import { BotanicalDivider, BowDivider, DiamondDivider, EmbossBranch, Floral, Icon, LeafPearlDivider, Pearl, Petals, Reveal } from './ornaments'
@@ -66,7 +66,7 @@ export function Hero() {
       </Reveal>
 
       <Reveal delay={100}>
-        <figure className="relative mx-auto mt-8 rounded-[22px] border border-hairline bg-ivory/70 p-1.5 shadow-[0_10px_30px_-18px_rgba(37,66,49,0.35)]">
+        <figure className="relative mx-auto mt-8 rounded-[22px] border border-hairline bg-ivory/70 p-1.5 shadow-[0_10px_30px_-18px_rgba(23,43,73,0.35)]">
           <div className="rounded-[17px] border border-sage/25 px-5 py-6">
             <p dir="rtl" lang="ar" className="font-arabic text-[1.7rem] leading-[2.1] text-forest">
               وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ
@@ -257,7 +257,7 @@ export function SaveTheDate() {
                 <p className="mt-2 text-[1.05rem] italic text-forest/75">Alhamdulillah — we can't wait to celebrate with you.</p>
               </div>
             ) : (
-              <div className="grid grid-cols-4 rounded-2xl border border-sage/40 bg-ivory/70 py-4 shadow-[0_14px_34px_-16px_rgba(37,66,49,0.35)]" role="timer" aria-live="off">
+              <div className="grid grid-cols-4 rounded-2xl border border-sage/40 bg-ivory/70 py-4 shadow-[0_14px_34px_-16px_rgba(23,43,73,0.35)]" role="timer" aria-live="off">
                 {cells.map(([label, v]) => (
                   <div key={label} className="px-1 [&+&]:border-l [&+&]:border-hairline">
                     <p className="text-[2rem] font-medium leading-none tabular-nums text-forest">{label === 'Days' ? v : pad(v)}</p>
@@ -273,7 +273,7 @@ export function SaveTheDate() {
             <button
               type="button"
               onClick={downloadIcs}
-              className="mb-2 mt-5 inline-flex items-center gap-2 rounded-full border border-sage/70 bg-ivory/50 px-6 py-2.5 text-[1.08rem] font-medium text-forest transition-all duration-300 ease-out hover:-translate-y-0.5 hover:bg-ivory hover:shadow-[0_8px_20px_-10px_rgba(37,66,49,0.45)]"
+              className="mb-2 mt-5 inline-flex items-center gap-2 rounded-full border border-sage/70 bg-ivory/50 px-6 py-2.5 text-[1.08rem] font-medium text-forest transition-all duration-300 ease-out hover:-translate-y-0.5 hover:bg-ivory hover:shadow-[0_8px_20px_-10px_rgba(23,43,73,0.45)]"
             >
               <Icon.Calendar className="h-[18px] w-[18px] text-sage" />
               Add to calendar
@@ -375,13 +375,12 @@ export function Venue() {
       <Title>Where we meet</Title>
 
       <Reveal className="mt-10">
-        <div className="mx-auto max-w-[19.5rem] rounded-b-[22px] rounded-t-[999px] border border-hairline bg-ivory/40 p-2 shadow-[0_24px_40px_-28px_rgba(37,66,49,0.45)]">
+        <div className="mx-auto max-w-[19.5rem] rounded-b-[22px] rounded-t-[999px] border border-hairline bg-ivory/40 p-2 shadow-[0_24px_40px_-28px_rgba(23,43,73,0.45)]">
           <div className="rounded-b-[16px] rounded-t-[999px] border border-sage/25 bg-gradient-to-b from-ivory/80 to-card/40 px-6 pb-10 pt-12">
             <img
               src={pin}
-              alt="Sage-green map pin adorned with white peonies and pearls"
+              alt="Map pin adorned with ivory flowers"
               className="float-soft mx-auto w-44"
-              style={{ WebkitMaskImage: 'radial-gradient(ellipse 50% 50% at 50% 50%, #000 62%, transparent 100%)', maskImage: 'radial-gradient(ellipse 50% 50% at 50% 50%, #000 62%, transparent 100%)' }}
             />
             <h3 className="mt-3 text-[2.1rem] font-medium leading-tight text-forest">{VENUE_NAME}</h3>
             <p className="mt-1 text-[1.12rem] tracking-wide text-forest/80">{VENUE_ADDRESS}</p>
@@ -389,7 +388,7 @@ export function Venue() {
               href={MAP_URL}
               target="_blank"
               rel="noreferrer"
-              className="mt-7 inline-flex items-center gap-2 rounded-full bg-sage px-7 py-3 text-[1.08rem] font-medium tracking-wide text-ivory shadow-[0_10px_22px_-10px_rgba(37,66,49,0.7),inset_0_1px_0_rgba(255,255,255,0.25)] transition-all duration-300 ease-out hover:-translate-y-0.5 hover:bg-[#62755f] hover:shadow-[0_16px_28px_-12px_rgba(37,66,49,0.75)] active:translate-y-0"
+              className="mt-7 inline-flex items-center gap-2 rounded-full bg-sage px-7 py-3 text-[1.08rem] font-medium tracking-wide text-ivory shadow-[0_10px_22px_-10px_rgba(23,43,73,0.7),inset_0_1px_0_rgba(255,255,255,0.25)] transition-all duration-300 ease-out hover:-translate-y-0.5 hover:bg-[#304361] hover:shadow-[0_16px_28px_-12px_rgba(23,43,73,0.75)] active:translate-y-0"
             >
               <Icon.Pin className="h-[18px] w-[18px]" />
               View on map
@@ -419,7 +418,7 @@ export function SpecialNote() {
       </Title>
 
       <Reveal className="mt-10">
-        <blockquote className="relative rounded-[20px] border border-sage/40 bg-ivory/80 px-6 pb-7 pt-9 shadow-[0_14px_30px_-20px_rgba(37,66,49,0.45)]">
+        <blockquote className="relative rounded-[20px] border border-sage/40 bg-ivory/80 px-6 pb-7 pt-9 shadow-[0_14px_30px_-20px_rgba(23,43,73,0.45)]">
           <span className="absolute -top-4 left-1/2 flex h-8 w-8 -translate-x-1/2 items-center justify-center rounded-full border border-sage/40 bg-ivory text-sage">
             <Icon.HeartFill className="h-3.5 w-3.5" />
           </span>
@@ -463,7 +462,7 @@ export function RsvpContact() {
         <div className="mt-4 flex flex-wrap justify-center gap-2.5">
           <a
             href="tel:+919913347940"
-            className="inline-flex items-center gap-2 rounded-full border border-sage/50 bg-ivory/70 px-4 py-2 text-[1.05rem] font-medium tracking-[0.04em] text-forest [font-variant-numeric:lining-nums_tabular-nums] transition-all duration-300 hover:-translate-y-0.5 hover:border-sage hover:bg-ivory hover:shadow-[0_8px_18px_-10px_rgba(37,66,49,0.45)]"
+            className="inline-flex items-center gap-2 rounded-full border border-sage/50 bg-ivory/70 px-4 py-2 text-[1.05rem] font-medium tracking-[0.04em] text-forest [font-variant-numeric:lining-nums_tabular-nums] transition-all duration-300 hover:-translate-y-0.5 hover:border-sage hover:bg-ivory hover:shadow-[0_8px_18px_-10px_rgba(23,43,73,0.45)]"
           >
             <Icon.Phone className="h-4 w-4 text-sage" />
             99133 47940

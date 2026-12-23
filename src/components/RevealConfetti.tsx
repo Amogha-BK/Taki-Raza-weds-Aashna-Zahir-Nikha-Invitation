@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react'
 
-const COLORS = ['#254231', '#6f8271', '#a4b19b', '#e5bfc3', '#f7f3eb', '#d8d1c5']
+const COLORS = ['#172b49', '#435674', '#ae8748', '#d5b77d', '#fffcf2', '#c7ab75']
 const DURATION = 3500
 
 export default function RevealConfetti() {
