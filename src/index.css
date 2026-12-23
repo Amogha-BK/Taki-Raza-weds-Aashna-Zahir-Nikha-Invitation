@@ -155,6 +155,50 @@
 }
 .float-soft { animation: float-soft 3.2s ease-in-out infinite; }
 
+@media (prefers-reduced-motion: no-preference) {
+  .is-open .venue-reveal.in .venue-pin {
+    animation: venue-pin-arrive 1.25s cubic-bezier(.2, .85, .3, 1) both;
+  }
+
+  .is-open .venue-reveal.in .venue-pin-float {
+    animation: venue-pin-float 4.6s ease-in-out 1.25s infinite;
+  }
+
+  .is-open .venue-reveal.in .venue-halo {
+    animation: venue-halo 3.6s ease-out .55s infinite both;
+  }
+
+  .is-open .venue-reveal.in .venue-detail {
+    animation: venue-detail-arrive .85s cubic-bezier(.22, 1, .36, 1) both;
+  }
+
+  .is-open .venue-reveal.in h3.venue-detail { animation-delay: .28s; }
+  .is-open .venue-reveal.in p.venue-detail { animation-delay: .46s; }
+  .is-open .venue-reveal.in div.venue-detail { animation-delay: .64s; }
+}
+
+@keyframes venue-pin-arrive {
+  0% { opacity: 0; transform: translateY(-30px) rotate(-9deg) scale(.8); }
+  62% { opacity: 1; transform: translateY(4px) rotate(3deg) scale(1.05); }
+  100% { transform: none; }
+}
+
+@keyframes venue-pin-float {
+  0%, 100% { transform: translateY(0) rotate(0); }
+  50% { transform: translateY(-11px) rotate(2deg); }
+}
+
+@keyframes venue-halo {
+  0% { opacity: 0; transform: scale(.68); }
+  22% { opacity: .75; }
+  75%, 100% { opacity: 0; transform: scale(1.35); }
+}
+
+@keyframes venue-detail-arrive {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+
 @keyframes eq {
   0%, 100% { transform: scaleY(0.3); }
   50% { transform: scaleY(1); }

@@ -50,6 +50,7 @@ export function Hero() {
     <Section className="pb-4 pt-36">
       <EmbossBranch className="pointer-events-none absolute -left-6 -top-2 w-44 rotate-[100deg] opacity-95" />
       <Floral corner="tr" size={250} className="-right-8 -top-8" depth={0.05} />
+      <Floral corner="bl" size={116} className="-bottom-9 -left-11" depth={0.025} />
       <Petals />
 
       <Reveal>
@@ -349,6 +350,7 @@ export function Timeline() {
   ]
   return (
     <Section className="pb-32" aria-label="Wedding events">
+      <Floral corner="tl" size={128} className="-left-10 -top-5" depth={0.035} />
       <EmbossBranch className="pointer-events-none absolute -left-16 -top-14 w-32 rotate-[100deg] opacity-80" flower={false} />
       <EmbossBranch className="pointer-events-none absolute -right-16 -top-14 w-32 -scale-x-100 rotate-[-100deg] opacity-80" flower={false} />
       <Floral corner="br" size={170} className="-bottom-6 -right-8" depth={0.04} />
@@ -374,26 +376,29 @@ export function Venue() {
       <Floral corner="bl" size={180} className="-bottom-4 -left-8" depth={0.04} />
       <Title>Where we meet</Title>
 
-      <Reveal className="mt-10">
-        <div className="mx-auto max-w-[19.5rem] rounded-b-[22px] rounded-t-[999px] border border-hairline bg-ivory/40 p-2 shadow-[0_24px_40px_-28px_rgba(23,43,73,0.45)]">
+      <Reveal className="venue-reveal mt-10">
+        <div className="relative mx-auto max-w-[19.5rem] rounded-b-[22px] rounded-t-[999px] border border-hairline bg-ivory/40 p-2 shadow-[0_24px_40px_-28px_rgba(23,43,73,0.45)]">
           <div className="rounded-b-[16px] rounded-t-[999px] border border-sage/25 bg-gradient-to-b from-ivory/80 to-card/40 px-6 pb-10 pt-12">
-            <img
-              src={pin}
-              alt="Map pin adorned with ivory flowers"
-              className="float-soft mx-auto w-44"
-            />
-            <h3 className="mt-3 text-[2.1rem] font-medium leading-tight text-forest">{VENUE_NAME}</h3>
-            <p className="mt-1 text-[1.12rem] tracking-wide text-forest/80">{VENUE_ADDRESS}</p>
-            <a
-              href={MAP_URL}
-              target="_blank"
-              rel="noreferrer"
-              className="mt-7 inline-flex items-center gap-2 rounded-full bg-sage px-7 py-3 text-[1.08rem] font-medium tracking-wide text-ivory shadow-[0_10px_22px_-10px_rgba(23,43,73,0.7),inset_0_1px_0_rgba(255,255,255,0.25)] transition-all duration-300 ease-out hover:-translate-y-0.5 hover:bg-[#304361] hover:shadow-[0_16px_28px_-12px_rgba(23,43,73,0.75)] active:translate-y-0"
-            >
-              <Icon.Pin className="h-[18px] w-[18px]" />
-              View on map
-            </a>
+            <div className="venue-pin relative mx-auto w-44">
+              <span className="venue-halo pointer-events-none absolute inset-[12%] rounded-full border border-gold/35" aria-hidden />
+              <img src={pin} alt="Map pin adorned with ivory flowers" className="venue-pin-float relative w-full" />
+            </div>
+            <h3 className="venue-detail mt-3 text-[2.1rem] font-medium leading-tight text-forest">{VENUE_NAME}</h3>
+            <p className="venue-detail mt-1 text-[1.12rem] tracking-wide text-forest/80">{VENUE_ADDRESS}</p>
+            <div className="venue-detail">
+              <a
+                href={MAP_URL}
+                target="_blank"
+                rel="noreferrer"
+                className="mt-7 inline-flex items-center gap-2 rounded-full bg-sage px-7 py-3 text-[1.08rem] font-medium tracking-wide text-ivory shadow-[0_10px_22px_-10px_rgba(23,43,73,0.7),inset_0_1px_0_rgba(255,255,255,0.25)] transition-all duration-300 ease-out hover:-translate-y-0.5 hover:bg-[#304361] hover:shadow-[0_16px_28px_-12px_rgba(23,43,73,0.75)] active:translate-y-0"
+              >
+                <Icon.Pin className="h-[18px] w-[18px]" />
+                View on map
+              </a>
+            </div>
           </div>
+          <Floral corner="tl" size={106} className="-left-5 top-7" depth={0.025} />
+          <Floral corner="br" size={106} className="-bottom-3 -right-5" depth={0.025} />
         </div>
       </Reveal>
 
@@ -456,6 +461,7 @@ export function SpecialNote() {
 export function RsvpContact() {
   return (
     <Section className="py-16">
+      <Floral corner="tr" size={130} className="-right-8 -top-3" depth={0.03} />
       <Reveal>
         <p className="label-track">RSVP contact</p>
         <p className="mt-2 text-[1.35rem] font-medium text-forest">Mr. Hasan Ali Sopariwala</p>
