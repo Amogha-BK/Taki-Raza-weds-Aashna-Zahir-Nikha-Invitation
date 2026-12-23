@@ -341,6 +341,7 @@ export function Timeline() {
   const [lineRef, lineIn] = useInView<HTMLDivElement>(0.2)
   const items = [
     { time: WEDDING_TIME, title: 'Nikah Ceremony', sub: `${WEDDING_DATE} · ${VENUE_NAME}`, icon: <Icon.Arch className="draw-icon h-16 w-16" /> },
+    { time: 'After Nikah Ceremony', title: 'Dinner', sub: VENUE_NAME, icon: <Icon.Cloche className="draw-icon h-16 w-16" /> },
   ]
   return (
     <Section className="pb-32" aria-label="Wedding events">
