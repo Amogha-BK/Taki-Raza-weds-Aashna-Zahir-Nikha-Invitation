@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from 'react'
-import weddingSong from './assets/saja-hai-bait-e-ali-o-zahra.mp3'
+import weddingSong from './assets/ali-kay-sath-hai-zehra-ki-shadi.mp3'
 import Envelope from './components/Envelope'
 import { MusicButton, useMusic } from './components/Music'
 import { Footer, Hero, Parents, RsvpContact, SaveTheDate, SectionBreak, SpecialNote, Timeline, Venue } from './components/Sections'
