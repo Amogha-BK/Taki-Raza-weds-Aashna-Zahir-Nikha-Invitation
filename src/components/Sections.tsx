@@ -88,6 +88,10 @@ export function Hero() {
         <p className="mx-auto max-w-[20rem] text-[1.15rem] leading-relaxed text-forest/85">
           In The Name of ALLAH, The Most Beneficent &amp; Merciful With The Blessings of 14 Masoomin (a.s) and his last Hujjat (a.t.f.s)
         </p>
+        <p className="mx-auto mt-5 max-w-[20rem] text-[1.15rem] leading-relaxed text-forest/85">
+          <span className="block">Late Mr.Mohammed Ali Jafar Bhai Sopariwala</span>
+          <span className="block">Late Mrs.Noorbanu ben Bachu bhai Jafri</span>
+        </p>
         <p className="mx-auto mt-5 max-w-[20rem] text-[1.2rem] leading-[1.65] text-forest/85">
           With hearts full of love and joy, and a prayer for Allah's blessing on the life they begin together, joyfully invite you to celebrate the wedding of
         </p>
@@ -119,16 +123,16 @@ export function Parents() {
           <div>
             <p className="label-track">Son of</p>
             <p className="mt-3 text-[1.08rem] leading-[1.55] text-forest">
-              Mr. Hasan Ali Sopariwala
-              <br />&amp; Mrs. Naznin Ben Sopariwala
+              Mrs. Naznin Ben Sopariwala
+              <br />&amp; Mr. Hasan Ali Sopariwala
             </p>
           </div>
           <span className="h-full min-h-24 w-px bg-gradient-to-b from-transparent via-hairline to-transparent" aria-hidden />
           <div>
             <p className="label-track">Daughter of</p>
             <p className="mt-3 text-[1.08rem] leading-[1.55] text-forest">
-              Mr. Zahir Abbas Bhimani
-              <br />&amp; Mrs. Mansura Ben Bhimani
+              Mrs. Mansura Ben Bhimani
+              <br />&amp; Mr. Zahir Abbas Bhimani
             </p>
           </div>
         </div>
