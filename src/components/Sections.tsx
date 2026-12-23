@@ -90,8 +90,8 @@ export function Hero() {
           In The Name of ALLAH, The Most Beneficent &amp; Merciful With The Blessings of 14 Masoomin (a.s) and his last Hujjat (a.t.f.s)
         </p>
         <p className="mx-auto mt-5 max-w-[20rem] text-[1.15rem] leading-relaxed text-forest/85">
-          <span className="block">Late Mr.Mohammed Ali Jafar Bhai Sopariwala</span>
           <span className="block">Late Mrs.Noorbanu ben Bachu bhai Jafri</span>
+          <span className="block">Late Mr.Mohammed Ali Jafar Bhai Sopariwala</span>
         </p>
         <p className="mx-auto mt-5 max-w-[20rem] text-[1.2rem] leading-[1.65] text-forest/85">
           With hearts full of love and joy, and a prayer for Allah's blessing on the life they begin together, joyfully invite you to celebrate the wedding of
@@ -430,7 +430,9 @@ export function SpecialNote() {
           <p className="text-[1.45rem] italic leading-snug text-forest">
             “Please do join us for my Chachu’s wedding! ❤️”
           </p>
-          <footer className="mt-3 text-[1.02rem] tracking-wide text-sage">— Mohammed Hadi, Ayan Ali &amp; Hasnain</footer>
+          <footer className="mx-auto mt-4 w-fit rounded-xl border border-gold/45 bg-gold/10 px-3 py-2 text-[1.1rem] font-bold leading-snug text-forest">
+            Mohammed Hadi, Ayan Ali &amp; Hasnain
+          </footer>
         </blockquote>
       </Reveal>
 
