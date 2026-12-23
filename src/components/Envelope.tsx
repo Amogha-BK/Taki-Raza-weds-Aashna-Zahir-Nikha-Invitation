@@ -117,7 +117,7 @@ function RibbonHalf({ side, open }: { side: 'left' | 'right'; open: boolean }) {
             <path d="M47 61C41 75 31 89 21 101" fill="none" stroke="#fff" strokeOpacity=".08" strokeWidth=".8" />
             <path d="M45 59C39 72 28 85 18 96" fill="none" stroke="#957452" strokeOpacity=".5" strokeWidth=".3" />
             {/* band, gathered toward the knot */}
-            <path d="M0 52.5C12 51.5 30 51 46 54.5L46 62C30 65 12 64.50 63.5Z" fill="url(#bandShade)" />
+            <path d="M0 52.5C12 51.5 30 51 46 54.5L46 62C30 65 12 64.5 0 63.5Z" fill="url(#bandShade)" />
             <path d="M0 54C14 54.5 30 54.5 46 56.5M0 58C14 58 32 58 46 58.5M0 61.5C14 61.5 30 61.5 46 60.5" fill="none" stroke="#fff" strokeOpacity=".06" strokeWidth=".6" />
             <path d="M30 52.2C38 53 42 54 46 55M30 63.8C38 63 42 62.5 46 61.5" fill="none" stroke="#94714b" strokeOpacity=".35" strokeWidth=".5" />
           </g>
