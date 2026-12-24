@@ -90,7 +90,7 @@ export function Hero() {
           In The Name of ALLAH, The Most Beneficent &amp; Merciful With The Blessings of 14 Masoomin (a.s) and his last Hujjat (a.t.f.s)
         </p>
         <p className="mx-auto mt-5 max-w-[20rem] text-[1.15rem] leading-relaxed text-forest/85">
-          <span className="block">Late Mrs.Noorbanu ben Bachu bhai Jafri</span>
+          <span className="block">Late Mrs.Noorbanu ben Binete Bachu bhai Jafri</span>
           <span className="block">Late Mr.Mohammed Ali Jafar Bhai Sopariwala</span>
         </p>
         <p className="mx-auto mt-5 max-w-[20rem] text-[1.2rem] leading-[1.65] text-forest/85">
